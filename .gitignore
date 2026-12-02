@@ -1,5 +1,21 @@
+# Secrets
 .env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Python
 venv/
+.venv/
 __pycache__/
-.pytest_cache/
-chroma_db/
+*.pyc
+
+# ChromaDB
+backend/chroma_db/
+
+# Logs
+*.log
